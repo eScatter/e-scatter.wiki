@@ -1,0 +1,1 @@
+Run `scripts/pri-gen.py > exposure.pri`. Pass the `--help` flag for additional options.
