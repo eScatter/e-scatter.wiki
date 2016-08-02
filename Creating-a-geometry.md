@@ -1,5 +1,3 @@
-*this page is a work in progress*
-
 The geometry used by the simulator consists of triangles with an inner and outer material.
 
 # Geometry file
