@@ -11,8 +11,8 @@ It has an attribute-only license for non-commercial use.
 cd e-scatter/data
 tar xf adus_v1_0.tar.gz
 cd elsepa
-gfortran elscata.f -o elscata
-gfortran elscatm.f -o elscatm
+gfortran -O elscata.f -o elscata
+gfortran -O elscatm.f -o elscatm
 ````
 ## ENDF library
 
