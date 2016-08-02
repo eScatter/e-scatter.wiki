@@ -32,7 +32,7 @@ Some sample materials are provided in `data/materials/*/definition.py`.
 
 ## Generate the cross-sections and compile the material
 
-`scripts/make-mat.py` is a wrapper around all the programs that generate the cross-sections and compile them into a material file. It takes a material definition Pyton file as input and creates a binary `.mat` file as output, which can be used in the simulator.
+`scripts/make-mat.py` is a wrapper around all the programs that generate the cross-sections and compile them into a material file. It takes a material definition Python file as input and creates a binary `.mat` file as output, which can be used in the simulator.
 
 ````bash
 cd e-scatter
@@ -40,3 +40,8 @@ scripts/make-mat.py data/materials/silicon/definition.py
 ````
 
 This will create the file `data/materials/silicon/silicon.mat`.
+
+You can plot the cross-sections with `cstool` and GNUplot:
+````bash
+bin/cstool plot-mat data/materials/silicon/silicon.mat | gnuplot
+````
