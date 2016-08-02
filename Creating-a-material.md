@@ -36,7 +36,7 @@ Some sample materials are provided in `data/materials/*/definition.py`.
 
 ````bash
 cd e-scatter
-scripts/make-mat.py data/materials/''silicon''/definition.py
+scripts/make-mat.py data/materials/silicon/definition.py
 ````
 
-This will create the file `data/materials/''silicon''/''silicon''.mat`.
+This will create the file `data/materials/silicon/silicon.mat`.
